@@ -32,8 +32,8 @@
           "value": "strict-origin-when-cross-origin"
         },
         {
-          "key": "X-Frame-Options",
-          "value": "DENY"
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors 'self' https://www.gravyie.me https://gravyie.me https://garvaditya.vercel.app http://localhost:9002"
         },
         {
           "key": "Permissions-Policy",
